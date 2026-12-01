@@ -1,0 +1,17 @@
+fr/iutbm/generique/ui/MainApp$2.class
+fr/iutbm/generique/engine/VideoProcessor.class
+fr/iutbm/generique/ui/MainApp$1.class
+fr/iutbm/generique/engine/ScrollMode.class
+fr/iutbm/generique/engine/ProgressListener.class
+fr/iutbm/generique/engine/CreditsRenderer.class
+fr/iutbm/generique/engine/CreditsText.class
+fr/iutbm/generique/engine/VideoInfo.class
+fr/iutbm/generique/ui/Launcher.class
+fr/iutbm/generique/engine/RenderSettings.class
+fr/iutbm/generique/ui/MainApp$3.class
+fr/iutbm/generique/ui/MainApp.class
+fr/iutbm/generique/engine/VideoProcessor$Timeline.class
+fr/iutbm/generique/engine/AudioMuxer.class
+fr/iutbm/generique/engine/CliMain.class
+fr/iutbm/generique/engine/VideoProcessingException.class
+fr/iutbm/generique/engine/CreditsCompositor.class
